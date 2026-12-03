@@ -1,5 +1,5 @@
 -  Hi, you can call me CybeRiz, or simply, just Riz.
--  major in 爛東西產出, minor in films and novels
+-  major in being a human, minor in films and novels and merch management
 <!---
 CyberRiZUKI/CyberRiZUKI is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 You can click the Preview link to take a look at your changes.
